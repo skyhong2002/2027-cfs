@@ -1,0 +1,108 @@
+{
+ "fallback.zh.390x844": "mailto:contact@sitcon.org?subject=SITCON 2027 贊助洽詢：範例公司&body=單位名稱：範例公司\n如何稱呼您：測試窗口\n聯絡方式：first@example.invalid\n\n第一版留言\n\n感興趣的方案／品項：\n• 前瞻級 — NT$79,000",
+ "fallback.zh.1440x900": "mailto:contact@sitcon.org?subject=SITCON 2027 贊助洽詢：範例公司&body=單位名稱：範例公司\n如何稱呼您：測試窗口\n聯絡方式：first@example.invalid\n\n第一版留言\n\n感興趣的方案／品項：\n• 前瞻級 — NT$79,000",
+ "quotation.zh.540x844": {
+  "subtotal": [
+   412,
+   524
+  ],
+  "overflow": 0
+ },
+ "quotation.zh.600x844": {
+  "subtotal": [
+   464,
+   584
+  ],
+  "overflow": 0
+ },
+ "menu.zh.844x390": "covered by interestButton",
+ "menu.zh.844x500": "covered by interestButton",
+ "tab-4.zh.390x844": {
+  "button": [
+   367,
+   435
+  ],
+  "visible": [
+   115,
+   370
+  ]
+ },
+ "contact.zh.1440x900": {
+  "dialog": true,
+  "focus": "BODY",
+  "formTop": 4883
+ },
+ "contact.zh.390x844": {
+  "dialog": true,
+  "focus": "BODY",
+  "formTop": 5276
+ },
+ "backtab-1.zh.390x844": {
+  "button": [
+   121,
+   189
+  ],
+  "visible": [
+   115,
+   370
+  ]
+ },
+ "fallback.en.1440x900": "mailto:contact@sitcon.org?subject=SITCON 2027 sponsorship inquiry: Example Company&body=Organization: Example Company\nName: Test Contact\nContact: first@example.invalid\n\nFirst message\n\nPlans / items of interest:\n• Visionary Tier — NT$79,000",
+ "expired-contact.zh.390x844": {
+  "focus": "organization",
+  "dialog": false,
+  "formTop": 32
+ },
+ "fallback.en.390x844": "mailto:contact@sitcon.org?subject=SITCON 2027 sponsorship inquiry: Example Company&body=Organization: Example Company\nName: Test Contact\nContact: first@example.invalid\n\nFirst message\n\nPlans / items of interest:\n• Visionary Tier — NT$79,000",
+ "quotation.en.540x844": {
+  "subtotal": [
+   510,
+   607
+  ],
+  "overflow": 67
+ },
+ "quotation.en.600x844": {
+  "subtotal": [
+   510,
+   607
+  ],
+  "overflow": 7
+ },
+ "menu.en.844x390": "covered by interestButton",
+ "menu.en.844x500": "covered by interestButton",
+ "tab-4.en.390x844": {
+  "button": [
+   278,
+   367
+  ],
+  "visible": [
+   150,
+   370
+  ]
+ },
+ "contact.en.1440x900": {
+  "dialog": true,
+  "focus": "BODY",
+  "formTop": 5413
+ },
+ "contact.en.390x844": {
+  "dialog": true,
+  "focus": "BODY",
+  "formTop": 5861
+ },
+ "backtab-1.en.390x844": {
+  "button": [
+   -10,
+   79
+  ],
+  "visible": [
+   150,
+   370
+  ]
+ },
+ "expired-contact.en.390x844": {
+  "focus": "organization",
+  "dialog": false,
+  "formTop": 32
+ }
+}
